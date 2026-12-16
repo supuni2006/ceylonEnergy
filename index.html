@@ -14,6 +14,7 @@
 
 <link rel="stylesheet" href="assets/type/icons.css">
 <link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/projects-page.css">
 </head>
 
 <body>
@@ -32,13 +33,14 @@
         <li><a href="#about">About</a></li>
         <li><a href="#what-we-do">Products</a></li>
         <li><a href="#our-packages">Packages</a></li>
-        <li><a href="projects.html">Projects</a></li>
+        <li><a href="#our-projects">Projects</a></li>
         <li><a href="#awards">Awards</a></li>
         <li><a href="#company-profile">Attatchments</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <a href="https://ceylon-crm.vercel.app/#/" target="_blank" rel="noopener" class="nav-crm-btn"><span class="crm-label">CRM</span> <span class="crm-arrow">&#8594;</span></a>
       <a href="https://spec-site-shk.vercel.app/" target="_blank" rel="noopener" class="nav-crm-btn"><span class="crm-label">Portal</span> <span class="crm-arrow">&#8594;</span></a>
+      <a href="https://solarcalculator-pi.vercel.app/" target="_blank" rel="noopener" class="nav-crm-btn"><span class="crm-label">Solar Calculation</span> <span class="crm-arrow">&#8594;</span></a>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -304,29 +306,53 @@
     <div class="section-head center">
       <p class="eyebrow center">Field Work</p>
       <h2 class="section-title reveal">Our Projects</h2>
-      <p class="lede reveal">Browse by site — pick a location, then a project, to see the photos.</p>
+      <p class="lede reveal">Pick a category — Completed Sites opens our location-wise projects.</p>
     </div>
-  </div>
-  <div class="container">
-    <nav class="gallery-crumbs" id="galleryCrumbs" aria-label="Gallery breadcrumb"></nav>
 
-    <!-- Level 1: locations (albums) -->
-    <div class="album-grid" id="albumGrid"></div>
+    <!-- The two image cards -->
+    <div class="pp-cards" id="ppCards">
+      <button type="button" class="pp-card" data-cat="sites">
+        <span class="pp-media">
+          <img id="ppCoverSites" alt="Completed Sites">
+          <span class="pp-count" id="ppCountSites"></span>
+        </span>
+        <span class="pp-body">
+          <span class="pp-eyebrow">Category · 01</span>
+          <span class="pp-title">Completed Sites</span>
+          <span class="pp-desc">Solar PV, wiring and protection installations delivered at homes, businesses and institutions across Sri Lanka.</span>
+          <span class="pp-cta">View photos <i>&rarr;</i></span>
+        </span>
+      </button>
+      <button type="button" class="pp-card" data-cat="services">
+        <span class="pp-media">
+          <img id="ppCoverServices" alt="Completed Services">
+          <span class="pp-count" id="ppCountServices"></span>
+        </span>
+        <span class="pp-body">
+          <span class="pp-eyebrow">Category · 02</span>
+          <span class="pp-title">Completed Services</span>
+          <span class="pp-desc">Panel cleaning, maintenance and after-sales support that keep our customers' systems performing at their best.</span>
+          <span class="pp-cta">View photos <i>&rarr;</i></span>
+        </span>
+      </button>
+    </div>
 
-    <!-- Level 2: projects within a location (sub-albums) -->
-    <div class="album-grid" id="subAlbumGrid" hidden></div>
-
-    <!-- Level 3: photos within a project -->
-    <div class="proj-grid" id="projGrid" hidden></div>
+    <!-- Drill-down for the chosen card: locations -> projects -> photos -->
+    <div id="ppGallery" hidden>
+      <nav class="gallery-crumbs" id="ppCrumbs" aria-label="Projects breadcrumb"></nav>
+      <div class="album-grid" id="ppAlbums" hidden></div>
+      <div class="proj-grid" id="ppGrid" hidden></div>
+      <p class="lede center" id="ppEmpty" hidden>No photos added yet.</p>
+    </div>
   </div>
 </section>
 
 <!-- lightbox -->
-<div class="lightbox" id="lightbox">
-  <button class="lightbox-close" id="lbClose" aria-label="Close">✕</button>
-  <button class="lightbox-nav prev" id="lbPrev" aria-label="Previous">‹</button>
-  <img id="lbImg" alt="Project photo">
-  <button class="lightbox-nav next" id="lbNext" aria-label="Next">›</button>
+<div class="lightbox" id="ppLightbox">
+  <button class="lightbox-close" id="ppLbClose" aria-label="Close">✕</button>
+  <button class="lightbox-nav prev" id="ppLbPrev" aria-label="Previous">‹</button>
+  <img id="ppLbImg" alt="Project photo">
+  <button class="lightbox-nav next" id="ppLbNext" aria-label="Next">›</button>
 </div>
 
 <!-- ============ AWARDS ============ -->
@@ -490,5 +516,6 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/projects-page.js"></script>
 </body>
 </html>

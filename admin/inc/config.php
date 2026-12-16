@@ -52,10 +52,17 @@ define('PROJECTS_IMAGES_DIR', SITE_ROOT . '/assets/images/completed-projects');
 define('AWARDS_JSON',         SITE_ROOT . '/assets/data/awards.json');
 define('AWARDS_IMAGES_DIR',   SITE_ROOT . '/assets/images/awards');
 
+// ---- project cards (Completed Sites / Completed Services) -----------------
+// Read by assets/js/projects-page.js on the live site ("Our Projects" cards).
+define('CARDS_JSON',       SITE_ROOT . '/assets/data/project-cards.json');
+define('CARDS_IMAGES_DIR', SITE_ROOT . '/assets/images/project-page');   // /completed-sites and /completed-services
+
 // ---- limits ------------------------------------------------------------
 define('MAX_PDF_BYTES',        35 * 1024 * 1024); // 35 MB — leaves headroom under the 40M/45M server limits for page images in the same request
 define('MAX_IMAGE_BYTES',      10 * 1024 * 1024); // 10 MB per page image
 define('MAX_AWARD_IMAGE_BYTES', 10 * 1024 * 1024); // 10 MB per award image
+define('MAX_CARD_IMAGE_BYTES',  10 * 1024 * 1024); // 10 MB per project-card photo
+define('MAX_CARD_FILES_PER_UPLOAD', 30);           // photos per upload submission
 define('MAX_ATTACHMENT_PAGES', 200);               // sanity cap on pages per attachment
 define('MAX_LOGIN_ATTEMPTS',    6);
 define('LOGIN_LOCKOUT_SECONDS', 300);

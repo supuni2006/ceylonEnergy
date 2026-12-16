@@ -285,6 +285,9 @@
   }
 
   (function initGallery(){
+    // The home page now uses the two category cards (projects-page.js),
+    // so skip the old location gallery when its markup isn't present.
+    if (!document.getElementById("albumGrid")) return;
     var crumbs      = document.getElementById("galleryCrumbs");
     var albumGrid    = document.getElementById("albumGrid");
     var subAlbumGrid = document.getElementById("subAlbumGrid");

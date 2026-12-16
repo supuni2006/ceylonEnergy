@@ -1,0 +1,4 @@
+<?php
+/** Completed Services now lives on the single Projects page. */
+header('Location: projects.php#services');
+exit;

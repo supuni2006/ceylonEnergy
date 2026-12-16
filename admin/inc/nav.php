@@ -22,11 +22,12 @@ function ce_admin_head($title) {
 }
 
 /**
- * $active is one of 'projects' | 'attachments' | 'awards'.
+ * $active is one of 'projects' | 'cards' | 'attachments' | 'awards'.
  */
 function ce_admin_header($active, $heading) {
     $tabs = [
         'projects'    => ['label' => 'Projects',    'href' => 'projects.php'],
+        'cards'       => ['label' => 'Project Cards', 'href' => 'cards.php'],
         'attachments' => ['label' => 'Attachments', 'href' => 'attachments.php'],
         'awards'      => ['label' => 'Awards',       'href' => 'awards.php'],
     ];

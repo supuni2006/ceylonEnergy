@@ -1,8 +1,8 @@
 <?php
 /**
- * The admin panel now has three separate pages (Projects, Attachments,
- * Awards) — see projects.php, attachments.php and awards.php. This file
- * is kept only as the default landing URL and just forwards to Projects.
+ * The admin panel now has four separate pages (Completed Sites = projects.php,
+ * Completed Services = cards.php, Attachments, Awards). This file is kept
+ * only as the default landing URL and just forwards to Completed Sites.
  */
 require_once __DIR__ . '/inc/auth.php';
 
