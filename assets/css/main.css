@@ -1168,3 +1168,7 @@ footer.site-footer{ background: var(--teal); border-top: 1px solid var(--teal); 
 .cp-launch{ grid-template-columns: 1fr; justify-items: center; gap: 24px; }
 .cp-launch-thumb{ width: 100%; max-width: 300px; }
 .cp-launch-actions{ justify-content: center; }
+
+/* Show photos in full colour, with no dark or faded effect */
+.proj-item img, .proj-item:hover img,
+.album-card img, .album-card:hover img{ filter: none; }
