@@ -5,8 +5,8 @@ require_once __DIR__ . '/inc/cards.php';
 ce_require_login();
 
 function ce_cards_back() {
-    // Completed Sites lives on projects.php, Completed Services on cards.php.
-    $page = (($_POST['category'] ?? '') === 'services') ? 'cards.php#services' : 'cards.php#sites';
+    // Each card has its own page.
+    $page = (($_POST['category'] ?? '') === 'services') ? 'cards.php' : 'completed-sites.php';
     header('Location: ' . $page);
     exit;
 }

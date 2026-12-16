@@ -1,8 +1,9 @@
 <?php
 /**
- * Shared <head> + header + tab navigation for the admin panel's three
- * pages (Projects, Attachments, Awards). Keeping this in one place means
- * the tab bar and page chrome stay identical everywhere.
+ * Shared <head> + header + tab navigation for the admin panel's
+ * pages (Projects, Completed Sites, Completed Services, Attachments, Awards).
+ * Keeping this in one place means the tab bar and page chrome stay
+ * identical everywhere.
  */
 
 function ce_admin_head($title) {
@@ -22,12 +23,13 @@ function ce_admin_head($title) {
 }
 
 /**
- * $active is one of 'projects' | 'cards' | 'attachments' | 'awards'.
+ * $active is one of 'projects' | 'sites' | 'cards' | 'attachments' | 'awards'.
  */
 function ce_admin_header($active, $heading) {
     $tabs = [
         'projects'    => ['label' => 'Projects',    'href' => 'projects.php'],
-        'cards'       => ['label' => 'Project Cards', 'href' => 'cards.php'],
+        'sites'       => ['label' => 'Completed Sites', 'href' => 'completed-sites.php'],
+        'cards'       => ['label' => 'Completed Services', 'href' => 'cards.php'],
         'attachments' => ['label' => 'Attachments', 'href' => 'attachments.php'],
         'awards'      => ['label' => 'Awards',       'href' => 'awards.php'],
     ];

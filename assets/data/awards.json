@@ -1,1 +1,23 @@
-[]
+[
+    {
+        "id": "20261216-071031-8adcd4",
+        "title": "Official Solar and Electrical car charging partner",
+        "year": null,
+        "imageUrl": "assets/images/awards/20261216-071031-8adcd4.png",
+        "addedAt": "2026-12-16T07:10:31+00:00"
+    },
+    {
+        "id": "20261216-071104-75b1a1",
+        "title": "Pride of the NATION",
+        "year": "2026",
+        "imageUrl": "assets/images/awards/20261216-071104-75b1a1.png",
+        "addedAt": "2026-12-16T07:11:04+00:00"
+    },
+    {
+        "id": "20261216-071132-97ea42",
+        "title": "ICONIC Awards",
+        "year": "2025",
+        "imageUrl": "assets/images/awards/20261216-071132-97ea42.jpg",
+        "addedAt": "2026-12-16T07:11:32+00:00"
+    }
+]

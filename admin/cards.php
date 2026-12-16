@@ -18,8 +18,7 @@ ce_admin_header('cards', 'Project Cards');
     <div class="notice notice-<?= $flash['type'] === 'error' ? 'error' : 'ok' ?>" id="admin-flash" tabindex="-1"><?= htmlspecialchars($flash['msg']) ?></div>
   <?php endif; ?>
 
-  <?php foreach (ce_card_categories() as $cat => $info):
-    $photos = ce_list_card_photos($cat); ?>
+<?php foreach (array_intersect_key(ce_card_categories(), ['services' => true]) as $cat => $info):    $photos = ce_list_card_photos($cat); ?>
 
     <section class="admin-card" id="<?= htmlspecialchars($cat) ?>">
       <h2><?= htmlspecialchars($info['label']) ?> (<?= count($photos) ?>)</h2>
