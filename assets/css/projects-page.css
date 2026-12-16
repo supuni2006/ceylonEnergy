@@ -1,0 +1,14 @@
+/* Projects page — two category cards (Completed Sites / Completed Services) */
+.pp-section{ min-height: 100vh; padding-top: clamp(110px, 14vw, 170px); }
+
+.pp-cards{
+  display:grid; grid-template-columns: repeat(2, 1fr); gap: 24px;
+  max-width: 980px; margin: 0 auto;
+}
+.pp-card{
+  display:block; width:100%; padding:0; text-align:left; font:inherit;
+  aspect-ratio: 4/3;
+}
+.pp-card img{ display:block; }
+@media (max-width: 640px){ .pp-cards{ grid-template-columns: 1fr; } }
+#ppGallery[hidden], #ppCards[hidden]{ display:none !important; }

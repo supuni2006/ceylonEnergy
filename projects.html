@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ceylon Energy Services — completed sites and completed services across Sri Lanka.">
+<link rel="shortcut icon" href="assets/images/favicon.ico">
+<title>Projects — Ceylon Energy Services</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/type/icons.css">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/projects-page.css">
+</head>
+
+<body>
+<!-- ============ NAV ============ -->
+<nav class="nav is-scrolled" id="siteNav">
+  <div class="nav-inner">
+    <a href="index.html#home" class="brand">
+      <img src="assets/images/logo@2x.ico" alt="Ceylon Energy &amp; Engineering Services" class="brand-full-logo">
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#what-we-do">Products</a></li>
+        <li><a href="index.html#our-packages">Packages</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="index.html#awards">Awards</a></li>
+        <li><a href="index.html#company-profile">Attatchments</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ PROJECTS PAGE ============ -->
+<section class="wrap-panel pad pp-section">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow center">Field Work</p>
+      <h1 class="section-title">Our Projects</h1>
+      <p class="lede">Pick a category to see the photos.</p>
+    </div>
+
+    <!-- The two image cards -->
+    <div class="pp-cards" id="ppCards">
+      <button type="button" class="album-card pp-card" data-cat="sites">
+        <img id="ppCoverSites" alt="Completed Sites">
+        <div class="album-label"><h4>Completed Sites</h4><span id="ppCountSites"></span></div>
+      </button>
+      <button type="button" class="album-card pp-card" data-cat="services">
+        <img id="ppCoverServices" alt="Completed Services">
+        <div class="album-label"><h4>Completed Services</h4><span id="ppCountServices"></span></div>
+      </button>
+    </div>
+
+    <!-- Photos of the chosen card -->
+    <div id="ppGallery" hidden>
+      <nav class="gallery-crumbs">
+        <button type="button" id="ppBack">All Projects</button>
+        <span class="sep">/</span>
+        <span class="current" id="ppTitle"></span>
+      </nav>
+      <div class="proj-grid" id="ppGrid"></div>
+      <p class="lede center" id="ppEmpty" hidden>No photos added yet.</p>
+    </div>
+  </div>
+</section>
+
+<!-- lightbox -->
+<div class="lightbox" id="ppLightbox">
+  <button class="lightbox-close" id="ppLbClose" aria-label="Close">✕</button>
+  <button class="lightbox-nav prev" id="ppLbPrev" aria-label="Previous">‹</button>
+  <img id="ppLbImg" alt="Project photo">
+  <button class="lightbox-nav next" id="ppLbNext" aria-label="Next">›</button>
+</div>
+
+<footer class="site-footer">
+  <div class="container sub-footer">
+    <p>© 2026 Ceylon Energy Services · All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="assets/js/projects-page.js"></script>
+</body>
+</html>
