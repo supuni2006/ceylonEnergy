@@ -1,4 +1,21 @@
 {
-    "sites": [],
-    "services": []
+    "sites": [
+        {
+            "id": "20261216-071803-f91cbd",
+            "url": "assets/images/project-page/completed-sites/20261216-071803-f91cbd.jpg",
+            "addedAt": "2026-12-16T07:18:03+00:00"
+        },
+        {
+            "id": "20261216-071803-d008a9",
+            "url": "assets/images/project-page/completed-sites/20261216-071803-d008a9.png",
+            "addedAt": "2026-12-16T07:18:03+00:00"
+        }
+    ],
+    "services": [
+        {
+            "id": "20261216-071812-cb8e86",
+            "url": "assets/images/project-page/completed-services/20261216-071812-cb8e86.png",
+            "addedAt": "2026-12-16T07:18:12+00:00"
+        }
+    ]
 }
