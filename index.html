@@ -15,6 +15,8 @@
 <link rel="stylesheet" href="assets/type/icons.css">
 <link rel="stylesheet" href="assets/css/main.css?v=4">
 <link rel="stylesheet" href="assets/css/projects-page.css?v=3">
+<!-- NEW: hero badge + scroll-to-top styles -->
+<link rel="stylesheet" href="assets/css/extras.css?v=1">
 
 </head>
 
@@ -64,18 +66,24 @@
         <span class="line"><span>Ceylon <em class="accent">Energy &</em></span></span>
         <span class="line"><span>Engineering Services</span></span>
       </h1>
-      <p class="hero-sub">Powering and protecting Sri Lankan homes and businesses with solar, security, lightning protection, and structural solutions.</p>
+      <p class="hero-sub"><b>9th Year of Excellence.</b> Powering and protecting Sri Lankan homes and businesses with solar, security, lightning protection, and structural solutions.</p>
       <div class="hero-cta">
         <a href="#contact" class="btn"><span>Get a Quote</span></a>
         <a href="#our-projects" class="btn btn-ghost"><span>See Our Work</span></a>
       </div>
       <div class="hero-stats">
-        <div class="stat"><b>500+</b><span>Completed Projects</span></div>
-        <div class="stat"><b>06</b><span>Service Disciplines</span></div>
-        <div class="stat"><b>8+</b><span>Years of Experience</span></div>
+        <div class="stat"><b>2018</b><span>Established</span></div>
+        <div class="stat"><b>500+</b><span>Completed projects</span></div>
+        <div class="stat"><b>6</b><span>Service disciplines</span></div>
       </div>
     </div>
   </div>
+
+  <!-- NEW: Year of Excellence badge (right side) -->
+  <img src="assets/images/badge-excellence.png"
+       alt="Year of Excellence, 2018 to 2026"
+       class="hero-badge">
+
   <div class="scroll-cue"><div class="wire"><i></i></div>Scroll</div>
 </section>
 
@@ -90,7 +98,7 @@
     </div>
     <div class="about-copy">
       <p class="eyebrow">Who We Are</p>
-      <h3 class="reveal">Powering a Sustainable Future Since 2018, 9th Year of Excellence in Energy & Engineering</h3>
+      <h3 class="reveal">Powering a Sustainable Future Since 2018, 8th Year of Excellence in Energy & Engineering</h3>
       <p class="reveal"><span class="dropcap">E</span>stablished&amp; in 2018, Ceylon Energy & Engineering Services (CEES) has over 8 years of experience in the solar energy industry, delivering reliable and innovative energy solutions across Sri Lanka.</p>
       <p class="reveal">We specialize in solar energy, battery storage, electrical engineering, security, lightning protection and structural solutions for residential, commercial and industrial customers.</p>
       <p class="reveal">Our commitment to quality, innovation, professional installation and dependable after-sales service drives us towards a greener future.</p>
@@ -514,10 +522,20 @@
   </div>
 </footer>
 
+<!-- NEW: scroll to top button -->
+<button id="scrollTopBtn" class="scroll-top" aria-label="Scroll to top" title="Back to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+       stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <polyline points="18 15 12 9 6 15"></polyline>
+  </svg>
+</button>
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="assets/js/main.js"></script>
 <script src="assets/js/projects-page.js"></script>
+<!-- NEW -->
+<script src="assets/js/extras.js"></script>
 </body>
 </html>
