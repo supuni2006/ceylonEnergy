@@ -26,7 +26,6 @@
     ],
     services: [
       // e.g.  SERVICES + "service-01.jpg",
-      "assets/images/solar-packages/ces-solar-services.png"
     ]
   };
 
