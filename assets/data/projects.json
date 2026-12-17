@@ -4,50 +4,9 @@
     "name": "Rathnapura",
     "projects": [
       {
-        "id": "proj-belihuloya-project-01",
-        "name": "Belihuloya project 01",
-        "photos": [
-          {
-            "id": "6a9e78792bd0069c8bdf5f3d",
-            "caption": "Rathnapura — Belihuloya project 01",
-            "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-01/xyvn0gkn1uefkzofvhlp?_a=BAMAROGq0",
-            "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-01/xyvn0gkn1uefkzofvhlp?_a=BAMAROGq0",
-            "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-01/xyvn0gkn1uefkzofvhlp?_a=BAMAROGq0"
-          },
-          {
-            "id": "6a9e787b2bd0069c8bdf5f3e",
-            "caption": "Rathnapura — Belihuloya project 01",
-            "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-01/izeqtgokg7pj5u2ekmzd?_a=BAMAROGq0",
-            "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-01/izeqtgokg7pj5u2ekmzd?_a=BAMAROGq0",
-            "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-01/izeqtgokg7pj5u2ekmzd?_a=BAMAROGq0"
-          },
-          {
-            "id": "6a9e787d2bd0069c8bdf5f3f",
-            "caption": "Rathnapura — Belihuloya project 01",
-            "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-01/fmkekvo35t85yapjh5aj?_a=BAMAROGq0",
-            "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-01/fmkekvo35t85yapjh5aj?_a=BAMAROGq0",
-            "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-01/fmkekvo35t85yapjh5aj?_a=BAMAROGq0"
-          },
-          {
-            "id": "6a9e787e2bd0069c8bdf5f40",
-            "caption": "Rathnapura — Belihuloya project 01",
-            "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-01/jl3azestftkmw3vfean1?_a=BAMAROGq0",
-            "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-01/jl3azestftkmw3vfean1?_a=BAMAROGq0",
-            "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-01/jl3azestftkmw3vfean1?_a=BAMAROGq0"
-          }
-        ]
-      },
-      {
         "id": "proj-belihuloya-project-02",
         "name": "Belihuloya project 02",
         "photos": [
-          {
-            "id": "6a9e787f2bd0069c8bdf5f42",
-            "caption": "Rathnapura — Belihuloya project 02",
-            "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-02/e5k1sy03lwnnuiar5wqq?_a=BAMAROGq0",
-            "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-02/e5k1sy03lwnnuiar5wqq?_a=BAMAROGq0",
-            "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-02/e5k1sy03lwnnuiar5wqq?_a=BAMAROGq0"
-          },
           {
             "id": "6a9e78802bd0069c8bdf5f43",
             "caption": "Rathnapura — Belihuloya project 02",
@@ -61,13 +20,6 @@
             "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-02/yqkfvvw1fd5pirwowahq?_a=BAMAROGq0",
             "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-02/yqkfvvw1fd5pirwowahq?_a=BAMAROGq0",
             "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-02/yqkfvvw1fd5pirwowahq?_a=BAMAROGq0"
-          },
-          {
-            "id": "6a9e78832bd0069c8bdf5f45",
-            "caption": "Rathnapura — Belihuloya project 02",
-            "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-02/ax0xhqpxuzfwqi5byjvg?_a=BAMAROGq0",
-            "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-02/ax0xhqpxuzfwqi5byjvg?_a=BAMAROGq0",
-            "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-belihuloya-project-02/ax0xhqpxuzfwqi5byjvg?_a=BAMAROGq0"
           }
         ]
       },
@@ -110,18 +62,18 @@
         "name": "Udawalawa project",
         "photos": [
           {
-            "id": "6a9e78892bd0069c8bdf5f4c",
-            "caption": "Rathnapura — Udawalawa project",
-            "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-udawalawa-project/gryvptucbwgsayu02eo8?_a=BAMAROGq0",
-            "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-udawalawa-project/gryvptucbwgsayu02eo8?_a=BAMAROGq0",
-            "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-udawalawa-project/gryvptucbwgsayu02eo8?_a=BAMAROGq0"
-          },
-          {
             "id": "6a9e788a2bd0069c8bdf5f4d",
             "caption": "Rathnapura — Udawalawa project",
             "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-udawalawa-project/lqb6zrkxdte8ol3ibwja?_a=BAMAROGq0",
             "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-udawalawa-project/lqb6zrkxdte8ol3ibwja?_a=BAMAROGq0",
             "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-udawalawa-project/lqb6zrkxdte8ol3ibwja?_a=BAMAROGq0"
+          },
+          {
+            "id": "6a9e78892bd0069c8bdf5f4c",
+            "caption": "Rathnapura — Udawalawa project",
+            "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-udawalawa-project/gryvptucbwgsayu02eo8?_a=BAMAROGq0",
+            "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-udawalawa-project/gryvptucbwgsayu02eo8?_a=BAMAROGq0",
+            "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-rathnapura/proj-udawalawa-project/gryvptucbwgsayu02eo8?_a=BAMAROGq0"
           },
           {
             "id": "6a9e788b2bd0069c8bdf5f4e",
@@ -270,13 +222,6 @@
         "name": "Microchip Solution - Moratuwa",
         "photos": [
           {
-            "id": "6a9e78a22bd0069c8bdf5f66",
-            "caption": "Colombo — Microchip Solution - Moratuwa",
-            "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-colombo/proj-microchip-solution-moratuwa/frlqliac5poreicbpn0d?_a=BAMAROGq0",
-            "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-colombo/proj-microchip-solution-moratuwa/frlqliac5poreicbpn0d?_a=BAMAROGq0",
-            "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-colombo/proj-microchip-solution-moratuwa/frlqliac5poreicbpn0d?_a=BAMAROGq0"
-          },
-          {
             "id": "6a9e78a42bd0069c8bdf5f67",
             "caption": "Colombo — Microchip Solution - Moratuwa",
             "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-colombo/proj-microchip-solution-moratuwa/hyhmseticnu8cpynem50?_a=BAMAROGq0",
@@ -317,6 +262,20 @@
         "name": "Wattala (I C M Perera 's site)",
         "photos": [
           {
+            "id": "6a9e78ac2bd0069c8bdf5f72",
+            "caption": "Gampaha — Wattala (I C M Perera 's site) ",
+            "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-gampaha/proj-wattala-i-c-m-perera-s-site/i33w1gd7fdpwr8uhktmo?_a=BAMAROGq0",
+            "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-gampaha/proj-wattala-i-c-m-perera-s-site/i33w1gd7fdpwr8uhktmo?_a=BAMAROGq0",
+            "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-gampaha/proj-wattala-i-c-m-perera-s-site/i33w1gd7fdpwr8uhktmo?_a=BAMAROGq0"
+          },
+          {
+            "id": "6a9e78ac2bd0069c8bdf5f72",
+            "caption": "Gampaha — Wattala (I C M Perera 's site) ",
+            "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-gampaha/proj-wattala-i-c-m-perera-s-site/i33w1gd7fdpwr8uhktmo?_a=BAMAROGq0",
+            "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-gampaha/proj-wattala-i-c-m-perera-s-site/i33w1gd7fdpwr8uhktmo?_a=BAMAROGq0",
+            "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-gampaha/proj-wattala-i-c-m-perera-s-site/i33w1gd7fdpwr8uhktmo?_a=BAMAROGq0"
+          },
+          {
             "id": "6a9e78a92bd0069c8bdf5f70",
             "caption": "Gampaha — Wattala (I C M Perera 's site) ",
             "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-gampaha/proj-wattala-i-c-m-perera-s-site/xr1fmk9mdsta2usura8s?_a=BAMAROGq0",
@@ -329,13 +288,6 @@
             "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-gampaha/proj-wattala-i-c-m-perera-s-site/cghiuvwksgvhzinkmbfo?_a=BAMAROGq0",
             "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-gampaha/proj-wattala-i-c-m-perera-s-site/cghiuvwksgvhzinkmbfo?_a=BAMAROGq0",
             "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-gampaha/proj-wattala-i-c-m-perera-s-site/cghiuvwksgvhzinkmbfo?_a=BAMAROGq0"
-          },
-          {
-            "id": "6a9e78ac2bd0069c8bdf5f72",
-            "caption": "Gampaha — Wattala (I C M Perera 's site) ",
-            "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-gampaha/proj-wattala-i-c-m-perera-s-site/i33w1gd7fdpwr8uhktmo?_a=BAMAROGq0",
-            "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-gampaha/proj-wattala-i-c-m-perera-s-site/i33w1gd7fdpwr8uhktmo?_a=BAMAROGq0",
-            "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-gampaha/proj-wattala-i-c-m-perera-s-site/i33w1gd7fdpwr8uhktmo?_a=BAMAROGq0"
           }
         ]
       }
@@ -408,13 +360,6 @@
             "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-dehiwala/proj-g-s-indika-perera-s-site/uplblosqmeajjlgflo4h?_a=BAMAROGq0",
             "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-dehiwala/proj-g-s-indika-perera-s-site/uplblosqmeajjlgflo4h?_a=BAMAROGq0",
             "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-dehiwala/proj-g-s-indika-perera-s-site/uplblosqmeajjlgflo4h?_a=BAMAROGq0"
-          },
-          {
-            "id": "6a9e78b62bd0069c8bdf5f83",
-            "caption": "Dehiwala — G S Indika Perera's site",
-            "thumb": "https://res.cloudinary.com/ocginzte/image/upload/c_fill,f_auto,h_300,q_auto,w_400/v1/ceylon-energy/completed-projects/loc-dehiwala/proj-g-s-indika-perera-s-site/peekpfnt3mcftc7uj7ec?_a=BAMAROGq0",
-            "medium": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_900/v1/ceylon-energy/completed-projects/loc-dehiwala/proj-g-s-indika-perera-s-site/peekpfnt3mcftc7uj7ec?_a=BAMAROGq0",
-            "large": "https://res.cloudinary.com/ocginzte/image/upload/c_limit,f_auto,q_auto,w_1600/v1/ceylon-energy/completed-projects/loc-dehiwala/proj-g-s-indika-perera-s-site/peekpfnt3mcftc7uj7ec?_a=BAMAROGq0"
           }
         ]
       }
