@@ -16,8 +16,55 @@
 <link rel="stylesheet" href="assets/css/main.css?v=4">
 <link rel="stylesheet" href="assets/css/projects-page.css?v=3">
 <!-- NEW: hero badge + scroll-to-top styles -->
-<link rel="stylesheet" href="assets/css/extras.css?v=1">
+<style>
+/* ===== MOBILE FIXES: badge + labeled button bar ===== */
+.mobile-cta-bar { display: none; }
 
+@media (max-width: 800px) {
+  .hero-badge {
+    position: relative !important;
+    top: auto !important; right: auto !important;
+    bottom: auto !important; left: auto !important;
+    width: 110px !important; height: 110px !important;
+    margin: 0 auto 18px !important;
+    transform: none !important;
+    animation: none !important;
+  }
+  .hero-badge::before { display: none !important; }
+
+  .cta-original { display: none !important; }
+
+  .mobile-cta-bar {
+    display: flex;
+    gap: 8px;
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 9999;
+    padding: 8px 10px calc(8px + env(safe-area-inset-bottom, 0px));
+    background: rgba(10, 30, 60, 0.94);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+  }
+  .mobile-cta-bar a {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 13px 6px;
+    background: #101d3b;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 10px;
+    font: 600 13px/1 system-ui, -apple-system, "Segoe UI", sans-serif;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .mobile-cta-bar a:active { background: #1e90d8; }
+  body { padding-bottom: 70px; }
+}
+</style>
 </head>
 
 <body>
@@ -74,7 +121,7 @@
       <div class="hero-stats">
         <div class="stat"><b>2018</b><span>Established</span></div>
         <div class="stat"><b>500+</b><span>Completed projects</span></div>
-        <div class="stat"><b>6</b><span>Service disciplines</span></div>
+        <div class="stat"><b>06</b><span>Service disciplines</span></div>
       </div>
     </div>
   </div>
@@ -611,6 +658,73 @@
 <script src="assets/js/main.js"></script>
 <script src="assets/js/projects-page.js"></script>
 <!-- NEW -->
-<script src="assets/js/extras.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var mq = window.matchMedia("(max-width: 800px)");
+
+  /* ---- Header buttons -> labeled bottom bar ---- */
+  var fallbackNames = ["CRM", "Portal", "Solar Cal"];
+  var found = Array.prototype.filter.call(
+    document.querySelectorAll("header a, header button, nav a, nav button, .navbar a"),
+    function (el) {
+      var t = el.textContent.trim();
+      return t.indexOf("→") !== -1 || /^(CRM|Portal|Solar\s*Cal)\b/i.test(t);
+    }
+  ).slice(0, 3);
+
+  if (found.length) {
+    var bar = document.createElement("div");
+    bar.className = "mobile-cta-bar";
+
+    found.forEach(function (orig, i) {
+      var label = orig.textContent.replace(/→/g, "").replace(/\s+/g, " ").trim()
+                  || fallbackNames[i] || "Open";
+      var href = orig.getAttribute("href");
+
+      var a = document.createElement("a");
+      a.href = href || "#";
+      if (orig.target) a.target = orig.target;
+      if (orig.rel) a.rel = orig.rel;
+      if (!href) {
+        a.addEventListener("click", function (e) { e.preventDefault(); orig.click(); });
+      }
+
+      var text = document.createElement("span");
+      text.textContent = label;
+      var arrow = document.createElement("b");
+      arrow.textContent = "→";
+      a.appendChild(text);
+      a.appendChild(arrow);
+      bar.appendChild(a);
+
+      orig.classList.add("cta-original");
+    });
+
+    document.body.appendChild(bar);
+  }
+
+  /* ---- Badge: inside the hero card on mobile ---- */
+  var badge = document.querySelector(".hero-badge");
+  var h1 = Array.prototype.filter.call(
+    document.querySelectorAll("h1"),
+    function (h) { return /Ceylon/i.test(h.textContent); }
+  )[0];
+  var home = badge ? badge.parentNode : null;
+
+  function placeBadge() {
+    if (!badge || !h1) return;
+    var card = h1.parentNode;
+    if (mq.matches) {
+      if (badge.parentNode !== card) card.insertBefore(badge, card.firstChild);
+    } else if (badge.parentNode !== home) {
+      home.insertBefore(badge, home.firstChild);
+    }
+  }
+  placeBadge();
+  if (mq.addEventListener) mq.addEventListener("change", placeBadge);
+  else mq.addListener(placeBadge);
+});
+</script>
+
 </body>
 </html>
