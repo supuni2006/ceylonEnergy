@@ -149,3 +149,91 @@ ce_admin_header('projects', 'Project Gallery');
 
 </main>
 <?php ce_admin_foot(); ?>
+<style>
+  .compact-alert {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px auto;
+    padding: 7px 12px;
+    background: #fdf0ef;
+    border: 1px solid #f0c9c6;
+    border-left: 4px solid #c0392b;
+    border-radius: 8px;
+    color: #8a2a21;
+    font: 500 13px/1.3 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .compact-alert .ca-text { flex: 1; }
+  .compact-alert a,
+  .compact-alert button {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #1565c0;
+    font: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  // Find the outermost element holding the long error text (not the whole page)
+  var all = document.body.querySelectorAll("div, p, section, aside, article");
+  var original = null;
+  for (var i = 0; i < all.length; i++) {
+    var t = all[i].textContent;
+    if (t.indexOf("will not work yet") !== -1 && t.indexOf("Add a location") === -1) {
+      original = all[i];
+      break;
+    }
+  }
+  if (!original) return;
+
+  // Keep the same width and alignment as the original box
+  var cs = getComputedStyle(original);
+  var width = original.offsetWidth;
+
+  // Reuse the original "setup check" link
+  var setupLink = null;
+  original.querySelectorAll("a").forEach(function (a) {
+    if (/setup check/i.test(a.textContent)) setupLink = a.getAttribute("href");
+  });
+
+  var bar = document.createElement("div");
+  bar.className = "compact-alert";
+  bar.setAttribute("role", "alert");
+  bar.style.maxWidth = width + "px";
+  bar.style.marginLeft = cs.marginLeft;
+  bar.style.marginRight = cs.marginRight;
+
+  var text = document.createElement("span");
+  text.className = "ca-text";
+  text.textContent = "⚠ Backend is offline, so adding and removing photos won't work yet.";
+  bar.appendChild(text);
+
+  var toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.textContent = "Details";
+  bar.appendChild(toggle);
+
+  if (setupLink) {
+    var link = document.createElement("a");
+    link.href = setupLink;
+    link.textContent = "Setup check";
+    bar.appendChild(link);
+  }
+
+  // Hide the big box; "Details" shows it again
+  original.style.display = "none";
+  original.parentNode.insertBefore(bar, original);
+
+  toggle.addEventListener("click", function () {
+    var hidden = original.style.display === "none";
+    original.style.display = hidden ? "" : "none";
+    toggle.textContent = hidden ? "Hide" : "Details";
+  });
+});
+</script>

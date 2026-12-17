@@ -65,6 +65,71 @@
   body { padding-bottom: 70px; }
 }
 </style>
+<style>
+/* ===== Scroll to top button ===== */
+#scrollTopBtn {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  background: linear-gradient(135deg, #22a7d6, #1565c0);
+  color: #fff;
+  cursor: pointer;
+  z-index: 9998;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35), 0 0 20px rgba(34, 167, 214, 0.45);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease, box-shadow 0.3s ease;
+}
+
+#scrollTopBtn.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+#scrollTopBtn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4), 0 0 28px rgba(34, 167, 214, 0.7);
+}
+
+#scrollTopBtn:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+#scrollTopBtn svg {
+  width: 22px;
+  height: 22px;
+  stroke: #fff;
+  stroke-width: 3;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Phones: sit above the bottom CRM / Portal / Solar Cal bar */
+@media (max-width: 800px) {
+  #scrollTopBtn {
+    right: 14px;
+    bottom: 84px;
+    width: 46px;
+    height: 46px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #scrollTopBtn { transition: none; }
+}
+</style>
 </head>
 
 <body>
@@ -724,6 +789,28 @@ document.addEventListener("DOMContentLoaded", function () {
   if (mq.addEventListener) mq.addEventListener("change", placeBadge);
   else mq.addListener(placeBadge);
 });
+</script>
+<button id="scrollTopBtn" type="button" aria-label="Scroll to top" title="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 15 12 9 18 15"></polyline></svg>
+</button>
+<script>
+(function () {
+  var btn = document.getElementById("scrollTopBtn");
+  if (!btn) return;
+
+  function toggle() {
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    btn.classList.toggle("show", y > 300);
+  }
+
+  window.addEventListener("scroll", toggle, { passive: true });
+  toggle();
+
+  btn.addEventListener("click", function () {
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+  });
+})();
 </script>
 
 </body>
