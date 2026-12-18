@@ -25,7 +25,7 @@
     position: relative !important;
     top: auto !important; right: auto !important;
     bottom: auto !important; left: auto !important;
-    width: 110px !important; height: 110px !important;
+    width: 160px !important; height: 160px !important;   /* was 110px */
     margin: 0 auto 18px !important;
     transform: none !important;
     animation: none !important;
@@ -191,20 +191,14 @@
     </div>
   </div>
 
-  <!-- NEW: Year of Excellence badge (right side) -->
-<!-- 8th Year of Excellence badge -->
-<div class="hero-badge" aria-label="8th Year of Excellence, 2018 to 2026">
-  <img src="assets/badge-8th-year.png" alt="8th Year of Excellence 2018 - 2026" loading="lazy">
-</div>
-
-<!-- ===== 8th Year of Excellence badge ===== -->
+<!-- ===== 8th Year of Excellence badge (right side) ===== -->
 <style>
   .hero-badge {
     position: absolute;
-    top: 270px;
-    right: 8%;
-    width: 250px;
-    height: 250px;
+    top: 230px;               /* nudged up a little to suit the bigger size */
+    right: 7%;
+    width: 360px;             /* was 250px */
+    height: 360px;            /* was 250px */
     z-index: 40;              /* above hero, below the fixed navbar */
     animation: badgeFloat 4s ease-in-out infinite;
   }
@@ -248,17 +242,17 @@
 
   /* Laptops */
   @media (max-width: 1300px) {
-    .hero-badge { width: 210px; height: 210px; right: 5%; }
+    .hero-badge { width: 300px; height: 300px; right: 4%; }   /* was 210px */
   }
 
   /* Tablets */
   @media (max-width: 1100px) {
-    .hero-badge { width: 160px; height: 160px; right: 3%; top: 250px; }
+    .hero-badge { width: 230px; height: 230px; right: 3%; top: 230px; }   /* was 160px */
   }
 
-  /* Phones: small badge in the top-right, under the navbar */
+  /* Phones: badge sits inside the hero card (size is set in the mobile-fixes block above) */
   @media (max-width: 800px) {
-    .hero-badge { width: 84px; height: 84px; top: 96px; right: 12px; animation: none; }
+    .hero-badge { width: 160px; height: 160px; top: 96px; right: 12px; animation: none; }   /* was 84px */
     .hero-badge::before { display: none; }
   }
 
